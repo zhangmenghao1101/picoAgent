@@ -1,0 +1,53 @@
+{
+  "external_model_called": false,
+  "artifact_root": "D:\\AI\\pico\\pico\\demo_outputs\\resume-demo\\demo-20261019-151146",
+  "session_id": "20261019-151146-88081d",
+  "checkpoint": {
+    "checkpoint_id": "ckpt_6d8aaf7b",
+    "parent_checkpoint_id": "ckpt_b7f5278f",
+    "schema_version": "phase1-v1",
+    "current_goal": "Read sample.py and remember the catalog entry",
+    "completed": [
+      "Read sample.py and captured the catalog entry."
+    ],
+    "current_blocker": "",
+    "next_step": "No next step recorded.",
+    "key_files": [
+      {
+        "path": "sample.py",
+        "freshness": "ee9b21a6267cb7dda7a151f49a673e89ebbdb96b3294e5f0fd02aff4009a5d3d"
+      }
+    ]
+  },
+  "scenarios": {
+    "same_workspace_and_runtime": {
+      "status": "full-valid",
+      "stale_paths": [],
+      "runtime_identity_mismatch_fields": [],
+      "stale_summary_invalidations": 0
+    },
+    "key_file_changed": {
+      "status": "partial-stale",
+      "stale_paths": [
+        "sample.py"
+      ],
+      "runtime_identity_mismatch_fields": [],
+      "stale_summary_invalidations": 1
+    },
+    "different_workspace": {
+      "status": "workspace-mismatch",
+      "stale_paths": [],
+      "runtime_identity_mismatch_fields": [
+        "cwd",
+        "workspace_fingerprint"
+      ],
+      "stale_summary_invalidations": 0
+    },
+    "checkpoint_schema_changed": {
+      "status": "schema-mismatch",
+      "stale_paths": [],
+      "runtime_identity_mismatch_fields": [],
+      "stale_summary_invalidations": 0
+    }
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "id": "20261019-151146-88081d",
+  "created_at": "2026-10-19T07:11:46.942272+00:00",
+  "workspace_root": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\pico-resume-demo-pmof6dr0\\workspace-a",
+  "history": [
+    {
+      "role": "user",
+      "content": "Read sample.py and remember the catalog entry",
+      "created_at": "2026-10-19T07:11:46.943751+00:00"
+    },
+    {
+      "role": "tool",
+      "name": "read_file",
+      "args": {
+        "path": "sample.py",
+        "start": 1,
+        "end": 20
+      },
+      "content": "# sample.py\n   1: def catalog_entry():\n   2:     return 'goat-mcp'",
+      "created_at": "2026-10-19T07:11:47.077078+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Read sample.py and captured the catalog entry.",
+      "created_at": "2026-10-19T07:11:47.203320+00:00"
+    }
+  ],
+  "memory": {
+    "working": {
+      "task_summary": "Read sample.py and remember the catalog entry",
+      "recent_files": [
+        "sample.py"
+      ]
+    },
+    "episodic_notes": [
+      {
+        "text": "1: def catalog_entry(): | 2:     return 'goat-mcp'",
+        "tags": [
+          "sample.py"
+        ],
+        "source": "sample.py",
+        "created_at": "2026-10-19T07:11:47.077078+00:00",
+        "note_index": 0,
+        "kind": "episodic"
+      }
+    ],
+    "file_summaries": {},
+    "task": "Read sample.py and remember the catalog entry",
+    "files": [
+      "sample.py"
+    ],
+    "notes": [
+      "1: def catalog_entry(): | 2:     return 'goat-mcp'"
+    ],
+    "next_note_index": 1,
+    "durable_topics": []
+  },
+  "checkpoints": {
+    "current_id": "ckpt_6d8aaf7b",
+    "items": {
+      "ckpt_b7f5278f": {
+        "checkpoint_id": "ckpt_b7f5278f",
+        "parent_checkpoint_id": "",
+        "schema_version": "phase1-v1",
+        "created_at": "2026-10-19T07:11:47.082079+00:00",
+        "current_goal": "Read sample.py and remember the catalog entry",
+        "completed": [],
+        "excluded": [],
+        "current_blocker": "",
+        "next_step": "Decide the next action after read_file.",
+        "key_files": [
+          {
+            "path": "sample.py",
+            "freshness": "ee9b21a6267cb7dda7a151f49a673e89ebbdb96b3294e5f0fd02aff4009a5d3d"
+          }
+        ],
+        "freshness": {
+          "sample.py": "ee9b21a6267cb7dda7a151f49a673e89ebbdb96b3294e5f0fd02aff4009a5d3d"
+        },
+        "summary": "tool_executed: Read sample.py and remember the catalog entry",
+        "runtime_identity": {
+          "session_id": "20261019-151146-88081d",
+          "cwd": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\pico-resume-demo-pmof6dr0\\workspace-a",
+          "model": "",
+          "model_client": "FakeModelClient",
+          "approval_policy": "never",
+          "read_only": true,
+          "max_steps": 4,
+          "max_new_tokens": 128,
+          "feature_flags": {
+            "memory": true,
+            "relevant_memory": true,
+            "context_reduction": true,
+            "prompt_cache": true
+          },
+          "shell_env_allowlist": [
+            "HOME",
+            "LANG",
+            "LC_ALL",
+            "LC_CTYPE",
+            "LOGNAME",
+            "PATH",
+            "PWD",
+            "SHELL",
+            "TERM",
+            "TMPDIR",
+            "TMP",
+            "TEMP",
+            "USER"
+          ],
+          "workspace_fingerprint": "92d284a13a7fe0de9b6c0e7d0f5c0ec6d7cf159be3420337496e9ed5abce23bb",
+          "tool_signature": "4426765ffaaf28349778456b4696f3dae2f5ff87eb4b74ad4e8c4e86ee0437fb"
+        }
+      },
+      "ckpt_6d8aaf7b": {
+        "checkpoint_id": "ckpt_6d8aaf7b",
+        "parent_checkpoint_id": "ckpt_b7f5278f",
+        "schema_version": "phase1-v1",
+        "created_at": "2026-10-19T07:11:47.206576+00:00",
+        "current_goal": "Read sample.py and remember the catalog entry",
+        "completed": [
+          "Read sample.py and captured the catalog entry."
+        ],
+        "excluded": [],
+        "current_blocker": "",
+        "next_step": "No next step recorded.",
+        "key_files": [
+          {
+            "path": "sample.py",
+            "freshness": "ee9b21a6267cb7dda7a151f49a673e89ebbdb96b3294e5f0fd02aff4009a5d3d"
+          }
+        ],
+        "freshness": {
+          "sample.py": "ee9b21a6267cb7dda7a151f49a673e89ebbdb96b3294e5f0fd02aff4009a5d3d"
+        },
+        "summary": "run_finished: Read sample.py and remember the catalog entry",
+        "runtime_identity": {
+          "session_id": "20261019-151146-88081d",
+          "cwd": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\pico-resume-demo-pmof6dr0\\workspace-a",
+          "model": "",
+          "model_client": "FakeModelClient",
+          "approval_policy": "never",
+          "read_only": true,
+          "max_steps": 4,
+          "max_new_tokens": 128,
+          "feature_flags": {
+            "memory": true,
+            "relevant_memory": true,
+            "context_reduction": true,
+            "prompt_cache": true
+          },
+          "shell_env_allowlist": [
+            "HOME",
+            "LANG",
+            "LC_ALL",
+            "LC_CTYPE",
+            "LOGNAME",
+            "PATH",
+            "PWD",
+            "SHELL",
+            "TERM",
+            "TMPDIR",
+            "TMP",
+            "TEMP",
+            "USER"
+          ],
+          "workspace_fingerprint": "92d284a13a7fe0de9b6c0e7d0f5c0ec6d7cf159be3420337496e9ed5abce23bb",
+          "tool_signature": "4426765ffaaf28349778456b4696f3dae2f5ff87eb4b74ad4e8c4e86ee0437fb"
+        }
+      }
+    }
+  },
+  "runtime_identity": {
+    "session_id": "20261019-151146-88081d",
+    "cwd": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\pico-resume-demo-pmof6dr0\\workspace-b",
+    "model": "",
+    "model_client": "FakeModelClient",
+    "approval_policy": "never",
+    "read_only": true,
+    "max_steps": 4,
+    "max_new_tokens": 128,
+    "feature_flags": {
+      "memory": true,
+      "relevant_memory": true,
+      "context_reduction": true,
+      "prompt_cache": true
+    },
+    "shell_env_allowlist": [
+      "HOME",
+      "LANG",
+      "LC_ALL",
+      "LC_CTYPE",
+      "LOGNAME",
+      "PATH",
+      "PWD",
+      "SHELL",
+      "TERM",
+      "TMPDIR",
+      "TMP",
+      "TEMP",
+      "USER"
+    ],
+    "workspace_fingerprint": "da8333fd48ad75c8c6c6ce2a224ae932951389444dea9e0b60f7905a5919e12f",
+    "tool_signature": "4426765ffaaf28349778456b4696f3dae2f5ff87eb4b74ad4e8c4e86ee0437fb"
+  },
+  "resume_state": {
+    "status": "workspace-mismatch",
+    "stale_paths": [],
+    "runtime_identity_mismatch_fields": [
+      "cwd",
+      "workspace_fingerprint"
+    ],
+    "stale_summary_invalidations": 0
+  }
+}
